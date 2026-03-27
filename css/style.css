@@ -1,0 +1,271 @@
+/* ============================================================
+   LeaveDesk — Global Styles
+   Font: DM Serif Display (headings) + DM Sans (body)
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-weight: 400;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: 'DM Serif Display', Georgia, serif;
+}
+
+/* ── Form Cards ─────────────────────────────────────────── */
+.form-card {
+  background: #fff;
+  border: 1px solid #e7e5e4;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.04);
+  transition: box-shadow .2s;
+}
+.form-card:focus-within {
+  box-shadow: 0 4px 16px rgba(0,0,0,.08);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 24px;
+  background: #fafaf9;
+  border-bottom: 1px solid #e7e5e4;
+}
+.card-header h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.15rem;
+  color: #1c1917;
+  letter-spacing: -.01em;
+}
+.section-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: #f59e0b;
+  color: #fff;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  flex-shrink: 0;
+}
+
+.card-body {
+  padding: 24px;
+}
+
+/* ── Field Groups ───────────────────────────────────────── */
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-group label {
+  font-size: .78rem;
+  font-weight: 600;
+  color: #57534e;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+}
+
+.required { color: #f59e0b; }
+
+.field-group input[type="text"],
+.field-group input[type="date"],
+.field-group input[type="number"],
+.field-group select,
+.field-group textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #e7e5e4;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .9rem;
+  color: #1c1917;
+  background: #fff;
+  transition: border-color .15s, box-shadow .15s;
+  outline: none;
+}
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245,158,11,.12);
+}
+.field-group input.is-invalid,
+.field-group select.is-invalid,
+.field-group textarea.is-invalid {
+  border-color: #ef4444;
+}
+
+.signature-input {
+  font-family: 'DM Serif Display', serif !important;
+  font-size: 1.15rem !important;
+  color: #1c1917 !important;
+  letter-spacing: .02em;
+}
+
+.field-error {
+  font-size: .75rem;
+  color: #ef4444;
+  min-height: 1em;
+}
+
+/* ── Radio Buttons ──────────────────────────────────────── */
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: .9rem;
+  color: #44403c;
+}
+.radio-label input[type="radio"] {
+  accent-color: #f59e0b;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* ── Submit Button ──────────────────────────────────────── */
+.submit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 32px;
+  background: #1c1917;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .9rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background .15s, transform .1s;
+  letter-spacing: .02em;
+}
+.submit-btn:hover { background: #f59e0b; }
+.submit-btn:active { transform: scale(.98); }
+.submit-btn:disabled { opacity: .6; cursor: not-allowed; }
+
+/* ── Admin: Stat Cards ──────────────────────────────────── */
+.stat-card {
+  background: #fff;
+  border: 1px solid #e7e5e4;
+  border-radius: 12px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.04);
+}
+.stat-label { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: #a8a29e; margin-bottom: 4px; }
+.stat-value { font-family: 'DM Serif Display', serif; font-size: 2rem; line-height: 1; color: #1c1917; }
+
+/* ── Admin: Filter Buttons ──────────────────────────────── */
+.filter-btn {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: .8rem;
+  font-weight: 600;
+  border: 1.5px solid #e7e5e4;
+  background: #fff;
+  color: #78716c;
+  cursor: pointer;
+  transition: all .15s;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: #1c1917;
+  color: #fff;
+  border-color: #1c1917;
+}
+
+/* ── Admin: Search ──────────────────────────────────────── */
+.search-input {
+  padding: 7px 14px;
+  border: 1.5px solid #e7e5e4;
+  border-radius: 8px;
+  font-size: .85rem;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  transition: border-color .15s;
+  min-width: 200px;
+}
+.search-input:focus { border-color: #f59e0b; }
+
+/* ── Admin: Table ───────────────────────────────────────── */
+tbody tr {
+  border-bottom: 1px solid #f5f5f4;
+  transition: background .1s;
+}
+tbody tr:hover { background: #fafaf9; }
+tbody td { padding: 12px 16px; color: #44403c; vertical-align: middle; }
+
+/* ── Status Badges ──────────────────────────────────────── */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.badge-pending  { background: #fef3c7; color: #92400e; }
+.badge-approved { background: #d1fae5; color: #065f46; }
+.badge-denied   { background: #fee2e2; color: #991b1b; }
+
+/* ── Action Buttons ─────────────────────────────────────── */
+.btn-approve {
+  padding: 6px 14px;
+  background: #d1fae5;
+  color: #065f46;
+  border: none;
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s;
+}
+.btn-approve:hover { background: #6ee7b7; }
+
+.btn-deny {
+  padding: 6px 14px;
+  background: #fee2e2;
+  color: #991b1b;
+  border: none;
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s;
+}
+.btn-deny:hover { background: #fca5a5; }
+
+.btn-view {
+  padding: 6px 14px;
+  background: #f5f5f4;
+  color: #44403c;
+  border: none;
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s;
+}
+.btn-view:hover { background: #e7e5e4; }
+
+/* ── Modal Detail Row ───────────────────────────────────── */
+.detail-row { display: flex; flex-direction: column; gap: 2px; }
+.detail-label { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #a8a29e; }
+.detail-value { font-size: .9rem; color: #1c1917; }
+
+/* ── Animations ─────────────────────────────────────────── */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.form-card { animation: fadeIn .3s ease both; }
+.form-card:nth-child(2) { animation-delay: .06s; }
+.form-card:nth-child(3) { animation-delay: .12s; }
